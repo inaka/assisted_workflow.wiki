@@ -1,3 +1,5 @@
+# Inaka's Development Flow
+
 In all of our projects (specially those hosted in our own github repositories)
 we work with Pull Requests and Code Reviews. The process in a nutshell is:
 * Grab a pivotal story/jira issue/github issue and mark it as started (e. g.
@@ -59,3 +61,6 @@ code review, keep in mind the following points:
   using [AW](http://github.com/inaka/assisted_workflow).
 * The blog post ["Effective Code Review"][effective-code-review] has a nice
   discussion of this topic.
+
+[elvis]: http://elvis.inakalabs.com
+[effective-code-review]: http://blog.fogcreek.com/effective-code-reviews-9-tips-from-a-converted-skeptic/
